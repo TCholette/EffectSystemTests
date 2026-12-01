@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 678d983bc547ba846ab5f3ec67e3f185, type: 3}
+  m_Name: ProjectileStandard
+  m_EditorClassIdentifier: Assembly-CSharp::EffetsConteneurScriptableObj
+  effets:
+  - rid: 5611290119574913098
+  references:
+    version: 2
+    RefIds:
+    - rid: 5611290119574913098
+      type: {class: SimpleValeur, ns: , asm: Assembly-CSharp}
+      data:
+        statScritableObjectReference: {fileID: 11400000, guid: 85d978f99cca57d4482bfcc76142fd34, type: 2}
+        enfants: []
+        target: {fileID: 0}
+        source: {fileID: 0}
+        valeur: 8

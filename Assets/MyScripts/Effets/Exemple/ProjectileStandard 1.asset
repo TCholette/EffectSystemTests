@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 678d983bc547ba846ab5f3ec67e3f185, type: 3}
+  m_Name: ProjectileStandard 1
+  m_EditorClassIdentifier: Assembly-CSharp::EffetsConteneurScriptableObj
+  effets:
+  - rid: 2064618981497241680
+  references:
+    version: 2
+    RefIds:
+    - rid: 2064618981497241680
+      type: {class: Duration, ns: , asm: Assembly-CSharp}
+      data:
+        statScritableObjectReference: {fileID: 0}
+        enfants:
+        - rid: 2064618981497241681
+        target: {fileID: 0}
+        source: {fileID: 0}
+        tick: 5
+        duration: 5
+        loop: 0
+    - rid: 2064618981497241681
+      type: {class: SimpleValeur, ns: , asm: Assembly-CSharp}
+      data:
+        statScritableObjectReference: {fileID: 0}
+        enfants:
+        - rid: 2064618981497241682
+        - rid: 2064618981497241684
+        target: {fileID: 0}
+        source: {fileID: 0}
+        valeur: 0.5
+    - rid: 2064618981497241682
+      type: {class: Duration, ns: , asm: Assembly-CSharp}
+      data:
+        statScritableObjectReference: {fileID: 0}
+        enfants:
+        - rid: 2064618981497241683
+        target: {fileID: 0}
+        source: {fileID: 0}
+        tick: 0
+        duration: 0
+        loop: 0
+    - rid: 2064618981497241683
+      type: {class: SimpleValeur, ns: , asm: Assembly-CSharp}
+      data:
+        statScritableObjectReference: {fileID: 0}
+        enfants: []
+        target: {fileID: 0}
+        source: {fileID: 0}
+        valeur: 2
+    - rid: 2064618981497241684
+      type: {class: Explosion, ns: , asm: Assembly-CSharp}
+      data:
+        statScritableObjectReference: {fileID: 0}
+        enfants: []
+        target: {fileID: 0}
+        source: {fileID: 0}
+        radius: 0
+        delayTimeBeforeStart: 0
