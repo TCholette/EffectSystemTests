@@ -10,7 +10,6 @@ public class Shoot : MonoBehaviour
         if (context.performed)
         {
             GameObject bullet = Instantiate(bulletTemplate, transform);
-            bullet.GetComponent<Bullet>().Init(enemy);
         }
     }
 }
