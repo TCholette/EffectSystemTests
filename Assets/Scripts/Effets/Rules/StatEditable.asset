@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: StatEditable
+  m_EditorClassIdentifier: Assembly-CSharp::StatsEffetEditable
+  bd: {fileID: 11400000, guid: 5fe6fcc207ccde34888dafef5011a2db, type: 2}
+  stats:
+  - valeur: 10
+    statScritableObjectReference: {fileID: 11400000, guid: 71136a705f453b049897cd105fd510f3, type: 2}
+    SkillName_ReadOnly: HP
+  - valeur: 1
+    statScritableObjectReference: {fileID: 11400000, guid: 6bc903b8f03517b46ad517dce83e77ab, type: 2}
+    SkillName_ReadOnly: Instant Damage Protection base
+  - valeur: 1
+    statScritableObjectReference: {fileID: 11400000, guid: 52a1c85b93e169041b37b312b79359ef, type: 2}
+    SkillName_ReadOnly: Instant Damage Protection Multiplyer
+  - valeur: 0
+    statScritableObjectReference: {fileID: 11400000, guid: 85d978f99cca57d4482bfcc76142fd34, type: 2}
+    SkillName_ReadOnly: Instant Damage
+  - valeur: 0
+    statScritableObjectReference: {fileID: 11400000, guid: 587c65cad71c1af4ebc54fd732b10d78, type: 2}
+    SkillName_ReadOnly: Instant Damage Protection base Upgrade
+  - valeur: 0
+    statScritableObjectReference: {fileID: 11400000, guid: 5e2478ca4250b654897ca63a37269886, type: 2}
+    SkillName_ReadOnly: Instant Damage Protection Upgrade
+  - valeur: 2
+    statScritableObjectReference: {fileID: 11400000, guid: e70f92158b131ad4f9fbfee572c1e6e6, type: 2}
+    SkillName_ReadOnly: Blast Damage Protection
+  - valeur: 0
+    statScritableObjectReference: {fileID: 11400000, guid: 9aff4de2bb9bc374fb727fed00d4f8c8, type: 2}
+    SkillName_ReadOnly: Poison Damage
+  - valeur: 0
+    statScritableObjectReference: {fileID: 11400000, guid: 054de9308f38058439ec04039e66de4d, type: 2}
+    SkillName_ReadOnly: Blast Damage
+  lastBD: {fileID: 11400000, guid: 5fe6fcc207ccde34888dafef5011a2db, type: 2}
+  lastRevision: 18

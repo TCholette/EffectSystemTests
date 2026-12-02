@@ -53,7 +53,22 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\BCLExtensions\TargetingPacks\netstandard2.1\analyzers\dotnet\roslyn4.0\cs\System.Text.Json.SourceGeneration.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Scripts\Entity\Entity.cs" />
+    <Compile Include="Assets\Scripts\Effets\SimpleValeur.cs" />
     <Compile Include="Assets\Scripts\Bullet.cs" />
+    <Compile Include="Assets\Scripts\Effets\StatsEffetEditable.cs" />
+    <Compile Include="Assets\Scripts\Effets\EffetManager.cs" />
+    <Compile Include="Assets\Scripts\Effets\StatEffet.cs" />
+    <Compile Include="Assets\Scripts\Effets\EffetDataTable.cs" />
+    <Compile Include="Assets\Scripts\Entity\EntityDummy.cs" />
+    <Compile Include="Assets\Scripts\Effets\EffetsConteneur.cs" />
+    <Compile Include="Assets\Scripts\Effets\StatsEffetDataBase.cs" />
+    <Compile Include="Assets\Scripts\Effets\StatEffetSer.cs" />
+    <Compile Include="Assets\Scripts\Effets\EffetBase.cs" />
+    <Compile Include="Assets\Scripts\Effets\Explosion.cs" />
+    <Compile Include="Assets\Scripts\Effets\Duration.cs" />
+    <Compile Include="Assets\Scripts\Effets\EffetsConteneurScriptableObj.cs" />
+    <Compile Include="Assets\Scripts\Effets\EffectType.cs" />
     <Compile Include="Assets\Scripts\Shoot.cs" />
   </ItemGroup>
   <ItemGroup>
